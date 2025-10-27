@@ -12,7 +12,7 @@
   --modal-background-variant-color: #{color.change($ui-base-color, $alpha: 0.7)};
   --modal-border-color: #{lighten($ui-base-color, 4%)};
   --background-border-color: #{lighten($ui-base-color, 4%)};
-  --background-color: #{darken($ui-base-color, 8%)};
+  --background-color: #1e3a8a;
   --background-color-tint: #{rgba(darken($ui-base-color, 8%), 0.9)};
   --surface-background-color: #{darken($ui-base-color, 4%)};
   --surface-variant-background-color: #{$ui-base-color};
